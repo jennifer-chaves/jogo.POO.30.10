@@ -7,7 +7,7 @@ export class Guerreiro extends Personagem {
     const esquiva = Util.randomizar(0, 50);
     const resistencia = Util.randomizar(0, 90);
     const vidaMax = Util.randomizar(1000, 40000);
-    super(nome + "", forca, 0, forca * 10, esquiva, resistencia, vidaMax, vidaMax);
+    super(nome + "", forca, 10, forca * 10, esquiva, resistencia, vidaMax, vidaMax);
   }
 
   public atacar(oponente: Personagem): void {

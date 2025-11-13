@@ -1,0 +1,42 @@
+[
+  {
+    "nome": "Lucas",
+    "tipo": "Guerreiro",
+    "vidaAtual": 1431,
+    "vidaMaxima": 1431,
+    "forca": 286,
+    "resistencia": 32
+  },
+  {
+    "nome": "Angelo",
+    "tipo": "Guerreiro",
+    "vidaAtual": 10666,
+    "vidaMaxima": 10666,
+    "forca": 509,
+    "resistencia": 6
+  },
+  {
+    "nome": "Edecio",
+    "tipo": "Guerreiro",
+    "vidaAtual": 30798,
+    "vidaMaxima": 30798,
+    "forca": 940,
+    "resistencia": 63
+  },
+  {
+    "nome": "Louise Priest",
+    "tipo": "Priest",
+    "vidaAtual": 1743,
+    "vidaMaxima": 1743,
+    "forca": 0,
+    "resistencia": 0
+  },
+  {
+    "nome": "Henrique Priest",
+    "tipo": "Priest",
+    "vidaAtual": 4748,
+    "vidaMaxima": 7608,
+    "forca": 0,
+    "resistencia": 0
+  }
+]

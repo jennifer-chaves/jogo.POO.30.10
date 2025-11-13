@@ -8,6 +8,7 @@ export class Priest extends Personagem {
   }
 
   public atacar(oponente: Personagem): void {
+    console.log(`--- Status Atual ---`);
     console.log(`${this._nome} tentou converter ${oponente.nome}`);
     this.ataque(oponente);
     oponente.contraAtacar(this);
@@ -19,15 +20,17 @@ export class Priest extends Personagem {
   }
 
   public aprimorarHabilidadePrincipal(): void {
-    throw new Error("Este personagem não pode executar esta ação");
+    console.log(`${this._nome} não pode aprimorar habilidades.`);
   }
 
   public regenerarVida(): void {
     this._vidaAtual += this._vidaMaxima * 0.1;
-    if (this._vidaAtual > this._vidaMaxima) this._vidaAtual = this._vidaMaxima;
+    if (this._vidaAtual > this._vidaMaxima) {
+      this._vidaAtual = this._vidaMaxima;
+    }
   }
 
-  private ataque(oponente: Personagem) {
+  private ataque(oponente: Personagem): void {
     const acertou: boolean = Util.randomizar(0, 100) < 40;
     if (acertou) {
       oponente.vidaAtual = 0;

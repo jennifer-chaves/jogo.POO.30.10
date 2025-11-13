@@ -91,8 +91,9 @@ if (personagens.length === 0) {
   personagens.push(new Guerreiro("Lucas"));
   personagens.push(new Guerreiro("Angelo"));
   personagens.push(new Guerreiro("Edecio"));
-  personagens.push(new Priest("Louise"));
+  personagens.push(new Priest("João"));
   personagens.push(new Priest("Henrique"));
+  personagens.push(new Priest("Miguel"));
 }
 
 function mostrarMenuAcoes(atacante: Personagem) {
@@ -166,10 +167,10 @@ while (true) {
       console.log("❌ Opção inválida.");
   }
 
+  console.log("\n--- Status Atual ---");
   
   personagens = personagens.filter((p) => p.vidaAtual > 0);
 
-  console.log("\n--- Status Atual ---");
   listarPersonagens(personagens);
   console.log("--------------------\n");
 }
